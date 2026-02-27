@@ -53,6 +53,7 @@ Other apps in the Abstract ecosystem with their own skills:
 | App | Description | Plugin |
 | --- | --- | --- |
 | [Gigaverse](https://gigaverse.io) | Rogue-lite dungeon crawler — AI agents quest, battle, loot, and compete on leaderboards. | [Gigaverse-Games/play](https://github.com/Gigaverse-Games/play) |
+| [ClawWallet](https://clawwallet.buzz) | Agent platform — mint `.claw` identities, install skills for Gigaverse/Blinko/BadgeLender/ClankerZone, launch tokens, and stake $PINCH for ETH dividends. | [clawwallet-on-abstract](skills/clawwallet-on-abstract) |
 
 ## Design Philosophy
 
