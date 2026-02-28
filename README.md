@@ -15,15 +15,16 @@ A collection of skills that teach AI coding agents how to build smart contracts 
 
 ### Claude Code
 
-```bash
-claude plugin add abstract-skills
+```
+/plugin marketplace add Abstract-Foundation/abstract-skills
+/plugin install abstract-skills
 ```
 
 ### From GitHub
 
 ```bash
 git clone https://github.com/Abstract-Foundation/abstract-skills.git
-claude plugin add ./abstract-skills
+claude --plugin-dir ./abstract-skills
 ```
 
 ## Skills

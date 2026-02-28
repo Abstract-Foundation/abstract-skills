@@ -1,5 +1,12 @@
 {
   "name": "abstract-skills",
   "version": "1.0.0",
-  "description": "Curated skills for building on Abstract — the consumer-focused Ethereum L2."
+  "description": "Curated skills for building on Abstract — the consumer-focused Ethereum L2.",
+  "author": {
+    "name": "Abstract Foundation",
+    "url": "https://github.com/Abstract-Foundation"
+  },
+  "homepage": "https://github.com/Abstract-Foundation/abstract-skills",
+  "repository": "https://github.com/Abstract-Foundation/abstract-skills",
+  "license": "MIT"
 }
